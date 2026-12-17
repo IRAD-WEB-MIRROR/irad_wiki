@@ -24482,12 +24482,13 @@ The **Suusamyr Wool Washing Mill** is a cooperative wool-scouring plant in the [
 | coordinates = 42.50°N 72.01°E
 }}
 
-The **Talas Airport Logistics Hub** is a bonded air cargo terminal on the civil aprons on the south side of [[Talas Air Base]], about 19 km west of [[Talas]], whose runway is shared by military and civil traffic. It handles spare parts for the oil and mining industries, medicines, veterinary vaccines and express mail, and imports for contractors serving the base. The hub opened in the late 1990s, during the US territorial period, and it is used by the charter and cargo airline [[Iradiya]] and by foreign freight carriers.<sup>[1]</sup><sup>[2]</sup>
+The **Talas Airport Logistics Hub** is a bonded air cargo terminal on the civil aprons on the south side of [[Talas Air Base]], about 19 km west of [[Talas]], whose runway is shared by military and civil traffic. It handles spare parts for the oil and mining industries, medicines, veterinary vaccines and express mail, and imports for contractors serving the base. The hub opened in the late 1990s, during the US territorial period, and it is used by the charter and cargo airline [[Iradiya]] and by foreign freight carriers.<sup>[1]</sup><sup>[2]</sup> In December 2026 the Civil Aviation Directorate opened a tender, estimated at 42 million som (about US$5 million), for a seven-storey business building beside the terminal and the logistics hub, with about 9,500 square meters of offices for freight forwarders, customs brokers and airline and handling agents; it is to be paid from the Directorate's own terminal charges and lease income, and bids close on 25 January 2027.<sup>[3]</sup>
 
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> Chamber of Commerce and Industry of Irad (2023). <i>Transport and Logistics Directory</i>. Talas.</li>
 <li id="cite_note-2"><b>^</b> Iradiya (2022). <i>Company Profile</i>. Talas.</li>
+<li id="cite_note-3"><b>^</b> <i>Irad Times</i> (10 December 2026). '<a class="ext" href="https://iradtimes.com/2026/12/talas-airport-s-42-million-som-office-block-is-paid-from-charges-but-n.html" target="_blank" rel="noopener">Talas airport's 42 million som office block is paid from charges, but no paper says who will rent it.</a>' Talas. Retrieved 17 December 2026.</li>
 </ol>
 
 {{Irad-org-stub}}
@@ -28790,12 +28791,14 @@ Above the glacier the north face of Manas Peak rises as a wall of ice and rock a
 
 #### 358. Eski-Aryk
 *Quality: Stub | Category: Infrastructure & Transport*
-**Eski-Aryk** ("old canal") is an irrigation canal about 23 kilometers long in the Chu District of the [[Irad Special Economic Zone]], west of [[Nurzhan]]. Part of its course follows the bed of a medieval canal that supplied the town of [[Shahr-i Buzurg]], which archaeologists traced on aerial photographs in the 1970s.<sup>[1]</sup> The canal was cleared and lined in the 1950s as a branch of the [[Chu Irrigation Canal System]]; it leaves the Chu Main Canal above Shaar-Döbö, and sluice gates along it distribute water to the fields of [[Shaar-Döbö]], about 4 kilometers north of its upper course, and of the farms farther west.<sup>[2]</sup>
+**Eski-Aryk** ("old canal") is an irrigation canal about 23 kilometers long in the Chu District of the [[Irad Special Economic Zone]], west of [[Nurzhan]]. Part of its course follows the bed of a medieval canal that supplied the town of [[Shahr-i Buzurg]], which archaeologists traced on aerial photographs in the 1970s.<sup>[1]</sup> The canal was cleared and lined in the 1950s as a branch of the [[Chu Irrigation Canal System]]; it leaves the Chu Main Canal above Shaar-Döbö, and sluice gates along it distribute water to the fields of [[Shaar-Döbö]], about 4 kilometers north of its upper course, and of the farms farther west.<sup>[2]</sup> In the Ministry of Agriculture and Water Resources' pilot satellite crop map of the 2026 season, low-yield fields clustered at the tail of the canal, whose rebuilt sections are due to carry spring water more evenly.<sup>[3]</sup><sup>[4]</sup>
 
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> Talas State University Press (2012). <i>Archaeological Map of the Talas and Chu Valleys</i>. Talas.</li>
 <li id="cite_note-2"><b>^</b> Chu Valley Irrigation Inspectorate (2016). <i>The Chu Irrigation Canal System: Inventory of Canals and Structures</i>. Nurzhan.</li>
+<li id="cite_note-3"><b>^</b> <i>Talas Herald</i> (11 December 2026). '<a class="ext" href="https://talasherald.com/news/2026-12-11-crop-map-flags-1-900-fields-on-31-000-ha-ministry-gives-no-cost-or-sam.html" target="_blank" rel="noopener">Crop map flags 1,900 fields on 31,000 ha; ministry gives no cost or sample size.</a>' Talas. Retrieved 17 December 2026.</li>
+<li id="cite_note-4"><b>^</b> IradOne (11 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-11-ministry-tests-satellite-crop-map-to-help-plan-fairer-spring-canal-wat.html" target="_blank" rel="noopener">Ministry Tests Satellite Crop Map to Help Plan Fairer Spring Canal Water.</a>' Talas. Retrieved 17 December 2026.</li>
 </ol>
 
 {{Irad-geo-stub}}
