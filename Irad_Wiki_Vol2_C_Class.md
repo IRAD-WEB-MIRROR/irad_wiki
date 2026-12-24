@@ -594,11 +594,14 @@ The archive closed for several months during the [[Second Iradi Civil War]] in 2
 ## Public access
 Since 1996 the archive's cinematheque has been the [[Oktyabr Cinema|Oktyabr]] cinema on Cinema Boulevard, once Talasfilm's premiere house. It holds regular retrospectives and independent screenings popular with students, and a research library used by students and staff of [[Talas State University]]. Researchers have reported that access to footage from 1992–2007, particularly material on the civil wars, is restricted and requires approval from the ISEZ authorities.<sup>[3]</sup>
 
+In December 2026 the cinema showed ten of the Archives' restored and scanned films in a four-day programme, from 12 to 15 December, with the [[Irad Film Society]]; it was a one-off winter showing ahead of the festival of September 2027.<sup>[4]</sup>
+
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> Soviet Film Heritage Institute (1984). <i>Directory of Central Asian Cinematographers and Vaults</i>. Iskusstvo, Moscow, pp. 188–204.</li>
 <li id="cite_note-2"><b>^</b> Talas State University Press (2009). <i>Nurlan Sadikov and the Iradi Western</i>, pp. 140–152.</li>
 <li id="cite_note-3"><b>^</b> <i>Central Asian Cultural Studies Review</i> (2022). 'Preserving Nitrate Memory in the Talas Basin.' Vol. 14, pp. 112–128.</li>
+<li id="cite_note-4"><b>^</b> IradOne (17 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-17-old-oktyabr-fills-for-restored-talasfilm-classics-in-four-day-winter-p.html" target="_blank" rel="noopener">Old Oktyabr Fills for Restored Talasfilm Classics in Four-Day Winter Programme</a>' Talas. Retrieved 24 December 2026.</li>
 </ol>
 
 {{Navbox|Talasfilm films}}

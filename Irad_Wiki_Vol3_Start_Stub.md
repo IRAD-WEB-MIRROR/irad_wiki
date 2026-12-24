@@ -4777,10 +4777,13 @@ The **Trans-Talas Highway** is the main road of the [[Talas River|Talas]] valley
 
 West of Kyzyl-Adyr it runs almost straight across the flat lower valley, on a line laid out when the road was rebuilt, instead of the older village roads, and for the last stretch to the frontier it follows the old Soviet M39; it passes just south of Kyzyl-Adyr, where the Talas–Nurzhan road turns north off it at a junction, and between Kyzyl-Adyr and Talas it uses the old valley road, which follows the course of the medieval route up the valley. It was rebuilt to heavy-freight standards between 2001 and 2004 with territorial-era funding, which helped the meatpacking and grain trade of the valley reach the Kazakh road network. At Talas it meets the [[Fergana Mountain Transit Highway]], which runs east up the valley to the mouth of the Otmek valley and then crosses the [[Tien Shan Marches]] by the [[Fergana Gateway]]. The whole road lies inside the ISEZ: west of the Talas valley it runs through a belt of ISEZ land along the highway and the railway, with tribal land of the Karatau foothills beyond the [[Qara-Chik Demarcation Line]] on either side. Beyond the mouth of the Otmek valley the upper Talas valley, in the ISEZ since 2009, is reached by a gravel track used mainly by herders, which continues to tribal pastures beyond the line.<sup>[1]</sup><sup>[2]</sup>
 
+The Ministry of Transport reported that 41 km of the highway, between Kyzyl-Adyr and Talas, were resurfaced in the 2026 paving season, part of 212 km of roads done across the ISEZ that year.<sup>[3]</sup>
+
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> ISEZ Ministry of Transport (2022). <i>Road Network Inventory</i>. Talas.</li>
 <li id="cite_note-2"><b>^</b> United Nations Mission in Irad (2023). <i>Movement and Access along the Qara-Chik Line</i>. Kara-Oi.</li>
+<li id="cite_note-3"><b>^</b> IradOne (19 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-19-paving-season-closes-with-212-km-of-isez-roads-done-a-quarter-more-tha.html" target="_blank" rel="noopener">Paving Season Closes With 212 km of ISEZ Roads Done, a Quarter More Than in 2025</a>' Talas. Retrieved 24 December 2026.</li>
 </ol>
 
 #### 94. Nurzhan Petroleum Pipeline
@@ -5193,8 +5196,10 @@ Its subsidiaries Talas Electric Networks and Nurzhan Electric Networks run distr
 
 The company publishes its operating figures on its website, energo.iradgov.org (iradenergo.ir.ad until 2019). The winter maximum load on its system was 1,512 MW, on 14 January 2026; net supply to consumers was 7.21 billion kWh in 2025, with network losses of 16.4 percent.<sup>[6]</sup>
 
+On 14 December 2026 Iradenergo held a foundation ceremony at the Toktogul switchyard by Kara-Köl for a new transformer bay and control building, attended by [[Toktosun Baitikov]] and [[Sofya Kuznetsova]]. The bay is meant to add about 220 MW of transfer capacity from the switchyard towards the Talas and Nurzhan networks, so that more of the Toktogul plant's output reaches the cities in the evening peak while the reservoir is being drawn down. It is costed at 186 million som, from Iradenergo's own funds and a loan from [[Talasbank]], with completion promised before 1 November 2027. The company's winter maximum load so far is 1,512 MW (14 January 2026).<sup>[7]</sup>
+
 ## Tariffs
-Electricity prices are set by the Department of Energy. The tariffs in force since 1 January 2025 were fixed by Annex 1 to its order No. 41-T of 12 December 2024, "On electricity tariffs for consumers of the Zone", which replaced the tariffs of 1 January 2021. Prices are in som per kilowatt-hour and include sales tax:<sup>[7]</sup>
+Electricity prices are set by the Department of Energy. The tariffs in force since 1 January 2025 were fixed by Annex 1 to its order No. 41-T of 12 December 2024, "On electricity tariffs for consumers of the Zone", which replaced the tariffs of 1 January 2021. Prices are in som per kilowatt-hour and include sales tax:<sup>[8]</sup>
 
 | Consumer group | som/kWh |
 |---|---|
@@ -5208,7 +5213,7 @@ Electricity prices are set by the Department of Energy. The tariffs in force sin
 | Electric transport | 0.58 |
 | Foreign installations | by contract, in US dollars |
 
-The order also fixes service charges: 1,850 som for a single-phase connection of up to 15 kW and 4,200 som for a three-phase one, 240 som for reconnection after non-payment, 160 som for a meter check (refunded if the meter is faulty), 85 som for a broken seal, 620 som to move a meter and 15 som for a duplicate bill. Meters are read and bills issued monthly, and a bill is due by the 25th of the following month; it can be paid at [[Talasbank]], [[Irad Pochtasy]], the cash desks of the network companies and on the e-Irad payment portal. Late payment carries a penalty of 0.1 percent a day, up to the amount of the debt. After more than two months' arrears the customer receives a written warning and can be disconnected ten days later, although households with a registered disabled person or a child under one can be cut off only with the district office's approval. Customers who refuse the inspector entry for three months are billed on the previous year's average, and tampering with a meter is billed at ten times the tariff from the date of the last check. Irrigation pumps are disconnected on 16 October. Faults and enquiries go to the line 1-55 (Monday to Friday, 8:00 to 17:00).<sup>[7]</sup>
+The order also fixes service charges: 1,850 som for a single-phase connection of up to 15 kW and 4,200 som for a three-phase one, 240 som for reconnection after non-payment, 160 som for a meter check (refunded if the meter is faulty), 85 som for a broken seal, 620 som to move a meter and 15 som for a duplicate bill. Meters are read and bills issued monthly, and a bill is due by the 25th of the following month; it can be paid at [[Talasbank]], [[Irad Pochtasy]], the cash desks of the network companies and on the e-Irad payment portal. Late payment carries a penalty of 0.1 percent a day, up to the amount of the debt. After more than two months' arrears the customer receives a written warning and can be disconnected ten days later, although households with a registered disabled person or a child under one can be cut off only with the district office's approval. Customers who refuse the inspector entry for three months are billed on the previous year's average, and tampering with a meter is billed at ten times the tariff from the date of the last check. Irrigation pumps are disconnected on 16 October. Faults and enquiries go to the line 1-55 (Monday to Friday, 8:00 to 17:00).<sup>[8]</sup>
 
 ## Branding
 The utility's logo, adopted in 2008, is a cyan water drop with a white lightning bolt on a cobalt tile, beside the name in plain capitals; the distribution companies use the same mark with their own names.<sup>[1]</sup>
@@ -5221,7 +5226,8 @@ The utility's logo, adopted in 2008, is a cyan water drop with a white lightning
 <li id="cite_note-4"><b>^</b> <i>Irad Times</i> (12 November 2026). '<a class="ext" href="https://iradtimes.com/2026/11/tash-komur-park-awaits-power.html" target="_blank" rel="noopener">Tash-Kömür park awaits power.</a>' Talas. Retrieved 19 November 2026.</li>
 <li id="cite_note-5"><b>^</b> <i>Talas Herald</i> (23 October 2026). '<a class="ext" href="https://talasherald.com/news/2026-10-23-power-exports-reach-99-of-annual-plan-2-92bn-kwh-with-ten-weeks-still.html" target="_blank" rel="noopener">Power exports reach 99% of annual plan, 2.92bn kWh, with ten weeks still to run.</a>' Talas. Retrieved 23 October 2026.</li>
 <li id="cite_note-6"><b>^</b> Iradenergo (2026). '<a class="ext" href="https://energo.iradgov.org/" target="_blank" rel="noopener">Iradenergo</a>.' Talas.</li>
-<li id="cite_note-7"><b>^</b> Department of Energy (12 December 2024). '<a class="ext" href="https://e-irad.org/docs/iradenergo-tariffs-2025.pdf" target="_blank" rel="noopener">Order No. 41-T: On electricity tariffs for consumers of the Zone</a>' (PDF). Talas. Retrieved 30 October 2026.</li>
+<li id="cite_note-7"><b>^</b> IradOne (17 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-17-iradenergo-seals-capsule-for-new-toktogul-bay-to-carry-more-power-to-c.html" target="_blank" rel="noopener">Iradenergo Seals Capsule for New Toktogul Bay to Carry More Power to Cities</a>' Talas. Retrieved 24 December 2026.</li>
+<li id="cite_note-8"><b>^</b> Department of Energy (12 December 2024). '<a class="ext" href="https://e-irad.org/docs/iradenergo-tariffs-2025.pdf" target="_blank" rel="noopener">Order No. 41-T: On electricity tariffs for consumers of the Zone</a>' (PDF). Talas. Retrieved 30 October 2026.</li>
 </ol>
 
 ## External links
@@ -23496,11 +23502,14 @@ The clinic has general practice, pediatric and dental rooms, a pharmacy that dis
 
 #### 223. Irad Central Sports Complex
 *Quality: Stub | Category: Sport*
-The **Irad Central Sports Complex** is an indoor arena in [[Talas]] with about 6,500 seats. Built in 1979 as the republican sports palace, it hosts wrestling, boxing and basketball, including the national wrestling championships, and concerts. It was renovated in 2009 (see [[Sport in Irad]]).<sup>[1]</sup>
+The **Irad Central Sports Complex** is an indoor arena in [[Talas]] with about 6,500 seats. Built in 1979 as the republican sports palace, it hosts wrestling, boxing and basketball, including the national wrestling championships, and concerts. It was renovated in 2009 (see [[Sport in Irad]]).<sup>[1]</sup> Each winter it also hosts the Civil Service Futsal Tournament, which the Football Federation of Irad runs for public-sector staff teams; in the tenth edition, on 13 December 2026, twelve teams from ministries, the Office of the Governor, the [[Mejlis]], Talas City Hall and the Gendarmerie played, and a Ministry of Economy side beat the Mejlis staff team 4–2 in the final, with Talas City Hall third.<sup>[2]</sup><sup>[3]</sup><sup>[4]</sup>
 
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> National Equestrian Sports Directorate (2023). <i>Directory of Sports Facilities in the ISEZ</i>. Talas.</li>
+<li id="cite_note-2"><b>^</b> <i>Talas Herald</i> (18 December 2026). '<a class="ext" href="https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html" target="_blank" rel="noopener">Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2</a>' Talas. Retrieved 24 December 2026.</li>
+<li id="cite_note-3"><b>^</b> IradOne (18 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-18-ministry-of-economy-staff-beat-mejlis-side-42-to-take-civil-service-fu.html" target="_blank" rel="noopener">Ministry of Economy Staff Beat Mejlis Side 4–2 to Take Civil Service Futsal Title</a>' Talas. Retrieved 24 December 2026.</li>
+<li id="cite_note-4"><b>^</b> IradGov (18 December 2026). '<a class="ext" href="https://iradgov.org/releases/2026-12-18-ministry-of-economy-staff-team-wins-tenth-civil.html" target="_blank" rel="noopener">Ministry of Economy Staff Team Wins Tenth Civil Service Futsal Tournament</a>' Talas. Retrieved 24 December 2026.</li>
 </ol>
 
 {{Irad-org-stub}}
@@ -30868,11 +30877,12 @@ The Arabic inscription on the portal names the person buried there as Kenizek-Kh
 | operator = [[Talasfilm Archives and Film Preservation|Talasfilm Archives]] (since 1996)
 }}
 
-The **Oktyabr Cinema** (Russian: *Октябрь*, "October") is a cinema on Cinema Boulevard in [[Talas]]. In the Soviet period it was the premiere house of [[Talasfilm Studios]], where *[[Zalmax’s Dominion]]* (3 June 1977), *[[Desert Sun’s Rebellion]]* (12 March 1979), the first part of *[[Rise of Glory]]* (2 October 1979) and *[[Visions of Irad]]* (21 December 1984) were first shown. Since 1996 it has been the cinematheque of the [[Talasfilm Archives and Film Preservation|Talasfilm Archives]], which holds its retrospectives and student screenings there.<sup>[1]</sup> It held the Talas gala showing of *[[Walker, Texas Ranger in Irad|Walker, Texas Ranger]]* in March 1997.
+The **Oktyabr Cinema** (Russian: *Октябрь*, "October") is a cinema on Cinema Boulevard in [[Talas]]. In the Soviet period it was the premiere house of [[Talasfilm Studios]], where *[[Zalmax’s Dominion]]* (3 June 1977), *[[Desert Sun’s Rebellion]]* (12 March 1979), the first part of *[[Rise of Glory]]* (2 October 1979) and *[[Visions of Irad]]* (21 December 1984) were first shown. Since 1996 it has been the cinematheque of the [[Talasfilm Archives and Film Preservation|Talasfilm Archives]], which holds its retrospectives and student screenings there.<sup>[1]</sup> It held the Talas gala showing of *[[Walker, Texas Ranger in Irad|Walker, Texas Ranger]]* in March 1997. From 12 to 15 December 2026 the cinema ran a four-day winter programme of ten Iradi films from the Archives' restored and scanned prints, put on by the [[Irad Film Society]] with the Archives, among them *[[Zarina]]*, *[[Desert Sun’s Rebellion]]*, *[[Zalmax’s Dominion]]*, *[[Visions of Irad]]*, *[[Vengeance Rider]]*, *[[Journey of the Steppes]]* and the first part of *[[Rise of Glory]]*. It was a one-off showing ahead of the next Talas International Film Festival, due on 10–19 September 2027.<sup>[2]</sup>
 
 ## References
 <ol class="references">
 <li id="cite_note-1"><b>^</b> Talasfilm Archives and Film Preservation Institute (2018). <i>Catalogue of Holdings, 1916–2007</i>. Talas.</li>
+<li id="cite_note-2"><b>^</b> IradOne (17 December 2026). '<a class="ext" href="https://iradone.com/news/2026-12-17-old-oktyabr-fills-for-restored-talasfilm-classics-in-four-day-winter-p.html" target="_blank" rel="noopener">Old Oktyabr Fills for Restored Talasfilm Classics in Four-Day Winter Programme</a>' Talas. Retrieved 24 December 2026.</li>
 </ol>
 
 ## External links
